@@ -21,3 +21,6 @@ outputs/
 # via a reviewed PR, not committed directly from local/test runs.
 agent-memory/_pending/**/*.md
 
+# roborev snapshots
+/.roborev/
+.roborev.toml
